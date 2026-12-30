@@ -170,12 +170,7 @@ cd electron && npm run electron:make -- --win
 
 ### Core Data Flow
 
-```
-User Input --> Router --> Tool Selection --> Tool Execution --> LLM Response --> UI
-                 |
-                 v
-            Embeddings --> Vector Search --> Context Retrieval
-```
+![User input reaches the router. The tool path runs through selection and execution to the LLM response and UI. The retrieval path uses embeddings and vector search to retrieve context.](docs/core-data-flow.svg)
 
 ### Tool Execution (Planner-Executor-Checker)
 

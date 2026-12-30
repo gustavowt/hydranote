@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 310" width="1536" height="310" font-family="Arial, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#12171d" role="img" aria-labelledby="title desc" data-projection="top">
+<title id="title">HydraNote core data flow</title>
+<desc id="desc">The router can send input to tool selection and execution, then the LLM response reaches the UI. The retrieval branch embeds the query, searches vectors and retrieves context.</desc>
+<rect x="0" y="0" width="1536.00" height="310.00" fill="#181f28" stroke="none"/>
+<defs>
+<marker id="planarrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#b5c8db"/>
+</marker>
+</defs>
+<path d="M236.00 80.00 L260.00 80.00 L268.00 80.00 L292.00 80.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M488.00 80.00 L512.00 80.00 L520.00 80.00 L544.00 80.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M740.00 80.00 L764.00 80.00 L772.00 80.00 L796.00 80.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M992.00 80.00 L1016.00 80.00 L1024.00 80.00 L1048.00 80.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M1244.00 80.00 L1268.00 80.00 L1276.00 80.00 L1300.00 80.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M488.00 230.00 L512.00 230.00 L520.00 230.00 L544.00 230.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M740.00 230.00 L764.00 230.00 L772.00 230.00 L796.00 230.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<path d="M390.00 120.00 L390.00 144.00 L390.00 166.00 L390.00 190.00" fill="none" stroke="#b5c8db" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#planarrow)"/>
+<g data-part-id="msg">
+<rect x="40.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#e8eef5" stroke="#e8eef5" stroke-width="1.2"/>
+<text x="138.00" y="80.00">
+<tspan x="138.00" y="74">User</tspan>
+<tspan x="138.00" y="103">input</tspan>
+</text>
+</g>
+<g data-part-id="route">
+<rect x="292.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#beadf9" stroke="#beadf9" stroke-width="1.2"/>
+<text x="390.00" y="80.00">
+<tspan x="390.00" y="89">Router</tspan>
+</text>
+</g>
+<g data-part-id="pick">
+<rect x="544.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#d7caff" stroke="#d7caff" stroke-width="1.2"/>
+<text x="642.00" y="80.00">
+<tspan x="642.00" y="74">Tool</tspan>
+<tspan x="642.00" y="103">selection</tspan>
+</text>
+</g>
+<g data-part-id="run">
+<rect x="796.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#d7caff" stroke="#d7caff" stroke-width="1.2"/>
+<text x="894.00" y="80.00">
+<tspan x="894.00" y="74">Tool</tspan>
+<tspan x="894.00" y="103">execution</tspan>
+</text>
+</g>
+<g data-part-id="reply">
+<rect x="1048.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#e8eef5" stroke="#e8eef5" stroke-width="1.2"/>
+<text x="1146.00" y="80.00">
+<tspan x="1146.00" y="74">LLM</tspan>
+<tspan x="1146.00" y="103">response</tspan>
+</text>
+</g>
+<g data-part-id="ui">
+<rect x="1300.00" y="40.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#e8eef5" stroke="#e8eef5" stroke-width="1.2"/>
+<text x="1398.00" y="80.00">
+<tspan x="1398.00" y="89">UI</tspan>
+</text>
+</g>
+<g data-part-id="embed">
+<rect x="292.00" y="190.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#88e1d8" stroke="#88e1d8" stroke-width="1.2"/>
+<text x="390.00" y="230.00">
+<tspan x="390.00" y="239">Embeddings</tspan>
+</text>
+</g>
+<g data-part-id="search">
+<rect x="544.00" y="190.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#88e1d8" stroke="#88e1d8" stroke-width="1.2"/>
+<text x="642.00" y="230.00">
+<tspan x="642.00" y="224">Vector</tspan>
+<tspan x="642.00" y="253">search</tspan>
+</text>
+</g>
+<g data-part-id="context">
+<rect x="796.00" y="190.00" width="196.00" height="80.00" rx="6.0" ry="6.0" fill="#88e1d8" stroke="#88e1d8" stroke-width="1.2"/>
+<text x="894.00" y="230.00">
+<tspan x="894.00" y="224">Context</tspan>
+<tspan x="894.00" y="253">retrieval</tspan>
+</text>
+</g>
+</svg>
